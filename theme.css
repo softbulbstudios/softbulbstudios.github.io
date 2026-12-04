@@ -109,6 +109,17 @@ html[data-theme="dark"] .card-banner{--card-ink:#171719;box-shadow:inset 0 0 0 1
 .signup-page a.signup-back{display:inline-flex;gap:8px;font-size:17px;color:#0066cc;text-decoration:none}
 .signup-page a.signup-back:hover{text-decoration:underline;text-underline-offset:4px}
 .signup-page .eyebrow{margin-top:32px}
+.signup-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px}
+.sb-lang{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;line-height:1.4}
+.article .sb-lang a{color:var(--muted);text-decoration:none}
+.article .sb-lang a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.article .sb-lang a[aria-current]{color:var(--ink);font-weight:600}
+.article .sb-hint.sb-translation-note{margin:-12px 0 28px}
+html:lang(ja) body,html:lang(ko) body,html:lang(zh-Hant) body{letter-spacing:0}
+html:lang(ja) body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Hiragino Sans','Yu Gothic UI',Meiryo,Arial,sans-serif}
+html:lang(ko) body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif}
+html:lang(zh-Hant) body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',Arial,sans-serif}
+html:lang(ko) .signup-page{word-break:keep-all;overflow-wrap:break-word}
 .article .signup-help{font-size:15px;margin-top:28px}
 .sb-form{--field-bg:#fff;margin-top:12px}
 .sb-form-body{border:0;margin:0;padding:0;min-width:0}
