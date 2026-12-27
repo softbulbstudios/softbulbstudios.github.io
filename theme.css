@@ -20,9 +20,9 @@ h1,h2,h3{font-weight:650;letter-spacing:-.045em}
 .sb-game-art{display:block;max-width:620px;margin:24px auto 0;overflow:hidden}.sb-game-art img{width:100%;height:auto}
 .sb-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}.sb-tile{min-width:0;min-height:590px;text-align:center;padding:44px 28px 0;overflow:hidden}.sb-tile h2{font-size:44px;margin:12px 0}.sb-tile>p:not(.eyebrow){font-size:20px;line-height:1.4}.sb-tile>.status{display:block;margin-top:9px;font-size:14px}
 .sb-systems{background:#f5f5f7}.sb-service-list{display:grid;grid-template-columns:1fr 1fr;max-width:430px;margin:58px auto 42px;text-align:left;border-top:1px solid var(--line);gap:0 32px}.sb-service-list span{font-size:21px;font-weight:600;letter-spacing:-.03em;padding:22px 0;border-bottom:1px solid var(--line)}
-.sb-baseball{background:#f3ebda}.sb-baseball-art{display:block;max-width:330px;margin:10px auto 0}.sb-baseball-art img{width:100%;mix-blend-mode:multiply}.sb-about{text-align:center;padding:88px 24px 94px}.sb-about h2{font-size:48px;margin:20px 0}.sb-about>p:not(.eyebrow){font-size:20px;color:var(--muted);line-height:1.5;margin-bottom:24px}
+.sb-baseball{background:#ececea}.sb-baseball-art{display:block;max-width:330px;margin:10px auto 0}.sb-baseball-art img{width:100%;mix-blend-mode:multiply}.sb-about{text-align:center;padding:88px 24px 94px}.sb-about h2{font-size:48px;margin:20px 0}.sb-about>p:not(.eyebrow){font-size:20px;color:var(--muted);line-height:1.5;margin-bottom:24px}
 .page-intro{text-align:center;margin-inline:auto;max-width:980px;padding:66px 0}.page-intro h1{font-size:64px;line-height:1.06;margin:18px 0 22px}.page-intro .lead{margin-inline:auto;max-width:720px;font-size:23px;line-height:1.45}.page-intro .actions{justify-content:center}
-.section-label{font-size:14px}.feature-grid{background:#f5f5f7;padding:40px;border-radius:22px;gap:40px;margin-bottom:48px}.feature-copy h2{font-size:40px}.feature-image{border-radius:8px}.baseball-project{background:#f5f1e9;padding:40px}.baseball-art{border-radius:12px}
+.section-label{font-size:14px}.feature-grid{background:#f5f5f7;padding:40px;border-radius:22px;gap:40px;margin-bottom:48px}.feature-copy h2{font-size:40px}.feature-image{border-radius:8px}.baseball-project{background:#ececea;padding:40px}.baseball-art{border-radius:12px}
 .section{padding:72px 0}.section-heading{display:block;text-align:center;margin-bottom:44px}.section-heading>.eyebrow{margin-bottom:18px}.section-heading h2,.section-heading p{margin-inline:auto}.section-heading h2{font-size:44px}.section-heading p{font-size:19px;line-height:1.6}
 .process-grid{gap:44px}.process-grid h3{font-size:28px}.process-grid p,.service-row p{font-size:17px}.row-list{border-top:0}.service-row{padding:32px 0}.service-row h3{font-size:28px}.blue-section{background:#f5f5f7;color:var(--ink);padding:70px 0}.blue-section .eyebrow,.blue-section p{color:var(--muted)}.blue-section .button{background:var(--blue);color:#fff;border-color:var(--blue)}
 .game-hero{gap:50px}.game-hero .actions{gap:12px}.game-hero .button{font-size:15px;padding:10px 18px}.contact-block{text-align:center;padding:75px 0}.contact-block h2{font-size:44px}.contact-block p{font-size:19px}.footer{max-width:1120px;font-size:13px;padding-top:24px}.article{margin-inline:auto}.article h1{font-size:56px}
@@ -65,15 +65,15 @@ html[data-theme="dark"] .footer{border-color:#2b2b2e}
 html[data-theme="dark"] a:focus-visible,html[data-theme="dark"] button:focus-visible,html[data-theme="dark"] summary:focus-visible{outline-color:#64b5ff}
 
 /* Baseball RPS player card sign-up banner. Colors come from the Baseball RPS artwork. */
-.card-banner{--card-ink:#121214;--card-paper:#f6e2c6;--card-blue:#1f4fd6;--card-red:#e2261c;--card-orange:#f39c12;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:48px;margin:0 0 72px;padding:72px 64px;border-radius:28px;background:var(--card-ink);color:#f5f5f7;overflow:hidden;scroll-margin-top:24px}
-.card-banner .eyebrow{color:var(--card-orange);font-size:15px;margin-bottom:16px}
+.card-banner{--card-ink:#141414;--card-paper:#f4f4f2;--card-blue:#3f7fd6;--card-red:#cd2e3a;--card-yellow:#ffc72c;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:48px;margin:0 0 72px;padding:72px 64px;border-radius:28px;background:var(--card-ink);color:#f5f5f7;overflow:hidden;scroll-margin-top:24px}
+.card-banner .eyebrow{color:var(--card-yellow);font-size:15px;margin-bottom:16px}
 .card-banner h2{font-size:72px;line-height:1.02;letter-spacing:-.05em;color:var(--card-paper)}
 .card-banner-lead{font-size:22px;line-height:1.45;color:#d2d2d7;margin:24px 0 0;max-width:560px}
 .card-banner-facts{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:10px}
 .card-banner-facts li{display:flex;align-items:baseline;gap:12px;font-size:17px;line-height:1.5;color:#a1a1a6}
 .card-banner-facts li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--card-blue);transform:translateY(-1px)}
 .card-banner-facts li:nth-child(2)::before{background:var(--card-red)}
-.card-banner-facts li:nth-child(3)::before{background:var(--card-orange)}
+.card-banner-facts li:nth-child(3)::before{background:var(--card-yellow)}
 .card-banner .actions{margin-top:34px}
 .card-banner .button{font-size:18px;padding:14px 28px}
 .card-banner-note{margin:22px 0 0;font-size:15px;color:#a1a1a6}
@@ -85,7 +85,7 @@ html[data-theme="dark"] .card-banner{--card-ink:#171719;box-shadow:inset 0 0 0 1
 @media(max-width:760px){.card-banner{grid-template-columns:1fr;gap:22px;margin:0 -8px 48px;padding:34px 24px 40px;border-radius:20px}.card-banner-art{order:-1}.card-banner-art svg{max-width:250px}.card-banner .eyebrow{font-size:14px;margin-bottom:12px}.card-banner h2{font-size:42px}.card-banner-lead{font-size:18px;margin-top:18px}.card-banner-facts li{font-size:16px}.card-banner .actions{margin-top:28px}.card-banner .button{font-size:16px;padding:12px 22px}}
 
 /* Current Baseball RPS title art and game communities. */
-.rps-artwork{position:relative;width:100%;aspect-ratio:1;overflow:hidden;border-radius:20px;background:#f2e8d7;isolation:isolate}
+.rps-artwork{position:relative;width:100%;aspect-ratio:1;overflow:hidden;border-radius:20px;background:#e4e4e2;isolation:isolate}
 .rps-artwork .rps-ballpark{position:absolute;inset:auto 0 0;width:100%;height:72%;object-fit:cover;object-position:center bottom;mask-image:linear-gradient(to bottom,transparent,#000 12%)}
 .rps-artwork .rps-wordmark{position:absolute;top:-2%;left:10%;width:80%;height:auto;z-index:1}
 .rps-artwork-compact{aspect-ratio:1.05}
@@ -177,3 +177,12 @@ html[data-theme="dark"] .sb-input:focus,html[data-theme="dark"] .sb-choice:has(i
 html[data-theme="dark"] .article .sb-msg.is-error,html[data-theme="dark"] .article .sb-status.is-error{color:#ff6961}
 html[data-theme="dark"] .sb-done{background:#171719}
 @media(max-width:760px){.article .sb-form-section h2{font-size:24px}.sb-agreement{padding:18px 18px}.sb-drop{padding:22px 16px}.sb-submit .button{width:100%;justify-content:center}.sb-done{padding:28px 22px}}
+
+/* Baseball RPS: the game's black, white and grey look. */
+.rps-play{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:44px auto 0;max-width:1040px}
+.rps-play figure{margin:0;min-width:0}
+.rps-play video,.rps-play img{display:block;width:100%;height:auto;aspect-ratio:1170/2532;object-fit:cover;background:#d3d3d1;border:8px solid #141414;border-radius:34px}
+.rps-play figcaption{margin-top:18px;text-align:center;font-size:17px;line-height:1.45;color:var(--muted)}
+.rps-play figcaption strong{display:block;color:var(--ink);font-size:20px;font-weight:600}
+html[data-theme="dark"] .rps-play video,html[data-theme="dark"] .rps-play img{border-color:#2b2b2e}
+@media(max-width:760px){.rps-play{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px -20px 0;padding:0 20px 14px}.rps-play figure{flex:0 0 74%;scroll-snap-align:center}.rps-play video,.rps-play img{border-width:6px;border-radius:28px}}
