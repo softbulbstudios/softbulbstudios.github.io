@@ -243,6 +243,10 @@
       document.querySelector('.signup-help').hidden = true;
       document.getElementById('done-count').textContent = count('received', n);
       var done = document.getElementById('signup-done');
+      // Next step after signing up: the same test buttons (or store buttons, see ../release.js), moved in here.
+      var game = document.querySelector('.signup-game');
+      var testers = game && game.querySelector('.tester-now');
+      if (testers) { document.getElementById('done-count').after(testers); game.hidden = true; }
       done.hidden = false;
       done.focus();
       done.scrollIntoView({ block: 'start' });

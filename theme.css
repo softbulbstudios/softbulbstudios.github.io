@@ -186,3 +186,25 @@ html[data-theme="dark"] .sb-done{background:#171719}
 .rps-play figcaption strong{display:block;color:var(--ink);font-size:20px;font-weight:600}
 html[data-theme="dark"] .rps-play video,html[data-theme="dark"] .rps-play img{border-color:#2b2b2e}
 @media(max-width:760px){.rps-play{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px -20px 0;padding:0 20px 14px}.rps-play figure{flex:0 0 74%;scroll-snap-align:center}.rps-play video,.rps-play img{border-width:6px;border-radius:28px}}
+/* Baseball RPS: tester buttons (game page and card sign-up page), game link on the sign-up page */
+.tester-now{max-width:640px;margin:34px auto 0;padding:24px 28px;border-radius:20px;background:#f5f5f7;text-align:left}
+.tester-now p.tester-now-title{margin:0 0 16px;font-size:20px;font-weight:600;line-height:1.3;color:var(--ink)}
+.tester-row{display:grid;grid-template-columns:130px minmax(0,1fr);align-items:center;gap:8px 16px}
+.tester-row+.tester-row{margin-top:12px}
+.tester-row>span{font-size:17px;color:var(--ink)}
+.tester-row>div{display:flex;flex-wrap:wrap;gap:10px}
+.tester-row .button{min-height:44px;padding:9px 18px;font-size:16px;gap:10px;white-space:nowrap}
+.tester-now p.tester-now-note{margin:16px 0 0;font-size:15px;line-height:1.5;color:var(--muted)}
+.tester-now-note a{color:#0066cc;text-underline-offset:3px;text-decoration:underline}
+.signup-game{margin:28px 0 0;padding:14px;border:1px solid var(--line);border-radius:20px}
+.article a.signup-game-link{display:flex;align-items:center;gap:18px;color:var(--ink);text-decoration:none}
+.article a.signup-game-link:hover strong{text-decoration:underline;text-underline-offset:4px}
+.signup-game img{flex:none;width:96px;height:96px;border-radius:10px;object-fit:cover}
+.signup-game-text{display:block;font-size:17px;line-height:1.45}
+.signup-game strong{display:block;margin-top:6px;font-size:17px;font-weight:600;color:#0066cc}
+.signup-game .tester-now{max-width:none;margin:14px 0 0;padding:20px;border-radius:12px}
+html[data-theme="dark"] .tester-now{background:var(--surface)}
+html[data-theme="dark"] .signup-game strong,html[data-theme="dark"] .tester-now-note a{color:#64b5ff}
+@media(max-width:760px){.tester-now{margin-top:26px;padding:20px}.tester-row{grid-template-columns:1fr}.tester-row .button{flex:1 1 auto}.signup-game .tester-now{padding:18px 16px}}
+.signup-game[hidden]{display:none}
+.sb-done .tester-now{max-width:none;margin:22px 0;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
