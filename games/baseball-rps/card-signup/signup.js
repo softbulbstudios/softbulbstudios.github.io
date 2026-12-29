@@ -160,6 +160,12 @@
   window.addEventListener('dragover', function (e) { e.preventDefault(); });
   window.addEventListener('drop', function (e) { e.preventDefault(); });
 
+  // A person without a league can leave the team empty; a league or team still has to name itself.
+  var team = document.getElementById('f-team');
+  Array.prototype.forEach.call(form.querySelectorAll('input[name=signupType]'), function (r) {
+    r.addEventListener('change', function () { team.required = /^A league/.test(r.value); });
+  });
+
   function answers() {
     var fd = new FormData(form);
     var items = document.querySelectorAll('#agreement li');
@@ -168,7 +174,7 @@
     Array.prototype.forEach.call(items, function (li, i) { agreement += '\n' + (i + 1) + '. ' + li.textContent.trim(); });
     return {
       signupType: fd.get('signupType') || '', fullName: fd.get('fullName') || '', email: fd.get('email') || '',
-      leagueTeam: fd.get('leagueTeam') || '', location: fd.get('location') || '', link: fd.get('link') || '',
+      leagueTeam: (fd.get('leagueTeam') || '').trim() || 'None (signed up alone)', location: fd.get('location') || '', link: fd.get('link') || '',
       people: fd.get('people') || '', stats: fd.get('stats') || '', photographer: fd.get('photographer') || '',
       agreed: fd.get('agree') === 'yes', signature: fd.get('signature') || '',
       agreementText: agreement, website: fd.get('website') || ''

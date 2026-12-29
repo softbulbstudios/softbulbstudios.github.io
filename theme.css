@@ -208,3 +208,29 @@ html[data-theme="dark"] .signup-game strong,html[data-theme="dark"] .tester-now-
 @media(max-width:760px){.tester-now{margin-top:26px;padding:20px}.tester-row{grid-template-columns:1fr}.tester-row .button{flex:1 1 auto}.signup-game .tester-now{padding:18px 16px}}
 .signup-game[hidden]{display:none}
 .sb-done .tester-now{max-width:none;margin:22px 0;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+/* Card sign-up page: what the pack is, before the form */
+.article .signup-figure{margin:28px 0 0}
+.signup-figure img{display:block;width:100%;height:auto;border-radius:20px}
+.signup-figure figcaption{margin-top:12px;font-size:15px;line-height:1.5;color:var(--muted);text-align:center}
+.signup-jump.actions{margin:24px 0 0}
+.article .signup-jump a.button{text-decoration:none}
+.signup-how{margin-top:44px}
+.article .signup-how h2{font-size:28px;margin:0 0 20px}
+.article .signup-how ol{list-style:none;counter-reset:how;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.article .signup-how li{counter-increment:how;margin:0;padding:20px;border-radius:16px;background:#f5f5f7}
+.signup-how li::before{content:counter(how);display:flex;align-items:center;justify-content:center;width:32px;height:32px;margin-bottom:14px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:16px;font-weight:600}
+.signup-how li strong{display:block;font-size:18px;line-height:1.35;color:var(--ink)}
+.signup-how li span{display:block;margin-top:6px;font-size:16px;line-height:1.5;color:var(--muted)}
+.article .signup-how p{margin:18px 0 0;font-size:16px;line-height:1.55;color:var(--muted)}
+.article .signup-who{margin:40px 0 0;font-size:17px;line-height:1.55;color:var(--muted)}
+.signup-who+.sb-form{scroll-margin-top:24px}
+.signup-where{margin:44px 0}
+.article .signup-where h2{font-size:28px;margin:0 0 20px}
+.article .signup-where ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px}
+.article .signup-where li{margin:0;padding:0}
+.signup-where img{display:block;width:100%;height:auto;margin:0 0 14px;border-radius:14px}
+.signup-where li strong{display:block;font-size:18px;line-height:1.35;color:var(--ink)}
+.signup-where li span{display:block;margin-top:4px;font-size:16px;line-height:1.5;color:var(--muted)}
+.article .signup-where p{margin:18px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+html[data-theme="dark"] .signup-how li{background:var(--surface)}
+@media(max-width:760px){.article .signup-how ol,.article .signup-where ol{grid-template-columns:1fr}.article .signup-where ol{row-gap:28px}.signup-figure img{border-radius:14px}.article .signup-how li{display:grid;grid-template-columns:32px 1fr;column-gap:14px;padding:18px 16px}.signup-how li::before{grid-row:1/3;margin:0}.signup-jump .button{width:100%;justify-content:center}}
