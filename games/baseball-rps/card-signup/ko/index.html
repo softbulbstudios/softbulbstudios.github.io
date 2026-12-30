@@ -58,12 +58,13 @@
       <div class="sb-field" id="photo-field">
         <span class="sb-label" id="photos-label">사진 (한 사람당 선명한 사진 1~3장)</span>
         <div class="sb-drop" id="photo-drop">
-          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-hint photo-msg">
+          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-rule photos-hint photo-msg">
           <label class="button secondary" id="photos-choose" for="photos">사진 선택</label>
           <span class="sb-drop-text">또는 여기에 끌어다 놓기</span>
         </div>
         <ul class="sb-file-list" id="photo-list" aria-label="선택한 사진" hidden></ul>
         <p class="sb-msg" id="photo-msg" aria-live="polite"></p>
+        <p class="sb-hint" id="photos-rule">프로야구 관련 이미지는 보내지 말아 주세요. MLB, KBO, NPB, CPBL 등 모든 프로 리그의 유니폼, 모자, 로고, 선수가 나온 사진은 저작권 문제로 사용할 수 없어요. 평상복이나 본인이 속한 아마추어 팀의 유니폼을 입은 사진은 괜찮아요.</p>
         <p class="sb-hint" id="photos-hint">한 장에 10MB까지 올릴 수 있어요. 사진이 너무 크거나(10MB 초과) 너무 많아서 올리기 어렵다면, 신청서를 먼저 제출한 뒤 메일 제목에 이름을 넣어 <a href="mailto:rps@softbulb.io?subject=Baseball%20RPS%20card%20photos">rps@softbulb.io</a>로 보내 주세요.</p>
       </div>
       <fieldset class="sb-field">

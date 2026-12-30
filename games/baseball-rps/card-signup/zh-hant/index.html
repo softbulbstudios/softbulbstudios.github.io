@@ -58,12 +58,13 @@
       <div class="sb-field" id="photo-field">
         <span class="sb-label" id="photos-label">照片（每人 1 到 3 張清楚的照片）</span>
         <div class="sb-drop" id="photo-drop">
-          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-hint photo-msg">
+          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-rule photos-hint photo-msg">
           <label class="button secondary" id="photos-choose" for="photos">選擇照片</label>
           <span class="sb-drop-text">或拖曳到這裡</span>
         </div>
         <ul class="sb-file-list" id="photo-list" aria-label="已選擇的照片" hidden></ul>
         <p class="sb-msg" id="photo-msg" aria-live="polite"></p>
+        <p class="sb-hint" id="photos-rule">請不要上傳任何職業棒球相關圖片。凡是出現 MLB、KBO、NPB、中職或其他職業聯盟的球衣、球帽、標誌或球員的照片，因著作權問題，我們都無法使用。穿便服或自己業餘球隊的球衣都沒問題。</p>
         <p class="sb-hint" id="photos-hint">每張最多 10 MB。照片太大（超過 10 MB）或太多而無法上傳嗎？請先送出表單，再將照片寄到 <a href="mailto:rps@softbulb.io?subject=Baseball%20RPS%20card%20photos">rps@softbulb.io</a>，並在主旨寫上你的名字。</p>
       </div>
       <fieldset class="sb-field">

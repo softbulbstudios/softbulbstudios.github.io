@@ -58,12 +58,13 @@
       <div class="sb-field" id="photo-field">
         <span class="sb-label" id="photos-label">写真（1人につき、はっきり写った写真1～3枚）</span>
         <div class="sb-drop" id="photo-drop">
-          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-hint photo-msg">
+          <input class="sb-file" id="photos" type="file" accept="image/*" multiple aria-labelledby="photos-label photos-choose" aria-describedby="photos-rule photos-hint photo-msg">
           <label class="button secondary" id="photos-choose" for="photos">写真を選ぶ</label>
           <span class="sb-drop-text">またはここにドラッグ</span>
         </div>
         <ul class="sb-file-list" id="photo-list" aria-label="選んだ写真" hidden></ul>
         <p class="sb-msg" id="photo-msg" aria-live="polite"></p>
+        <p class="sb-hint" id="photos-rule">プロ野球に関する画像は送らないでください。MLB、KBO、NPB、CPBLを含むすべてのプロリーグのユニフォーム、帽子、ロゴ、選手が写った写真は、著作権上の理由により使用できません。普段着や、ご自身が所属するアマチュアチームのユニフォームなら問題ありません。</p>
         <p class="sb-hint" id="photos-hint">1枚10 MBまでです。写真が大きすぎる（10 MB超）か、多すぎてアップロードできない場合は、先にフォームを送信してから、件名にお名前を入れて <a href="mailto:rps@softbulb.io?subject=Baseball%20RPS%20card%20photos">rps@softbulb.io</a> にメールで送ってください。</p>
       </div>
       <fieldset class="sb-field">
